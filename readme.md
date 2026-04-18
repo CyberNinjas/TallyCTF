@@ -1,48 +1,121 @@
-# TallyCTF
 
->  Capture The Flag Scoreboard and Event Management
+# TallyCTF 🏁
 
-## Table of Contents
+> A lightweight Capture The Flag (CTF) scoreboard and event management platform built for security competitions and training environments.
 
-- [Install](#install)
+---
+
+## 📌 Overview
+
+TallyCTF is a web-based platform designed to manage CTF events, track team scores in real time, and simplify event administration for organizers. It provides a simple setup process and a flexible structure for customization.
+
+---
+
+## 📚 Table of Contents
+
+- [Installation](#installation)
 - [Usage](#usage)
-- [Contribute](#contribute)
+- [Development](#development)
+- [Contributing](#contributing)
 - [License](#license)
 
-## Install
-Install Node using the most recently released installer then install Bower and Gulp globally.
+---
 
-Using the legacy Node installation has caused installation errors in the past, so it's recommended to use the most recent version.
-```
+## ⚙️ Installation
+
+### 1. Install Prerequisites
+
+Install the latest stable version of **Node.js** (avoid legacy versions to prevent dependency issues).
+
+Then install global tools:
+
+```bash
 npm install -g bower
 npm install -g gulp
-```
+````
 
-From the project root run:
+---
+
+### 2. Project Setup
+
+Clone the repository and install dependencies:
+
 ```
+git clone <repo-url>
+cd tallyctf
 npm install
 ```
-The installation should end with the `postinstall` script defined in the `package.json` file that runs bower install from the same directory.
-If the installation process errors be sure to run `bower install manually`.
 
-## Usage
+During installation, the `postinstall` script will automatically run `bower install`.
 
-To serve the application locally simply run
+If needed, run manually:
+
+```
+bower install
+```
+
+---
+
+## 🚀 Usage
+
+### Start Development Server
+
 ```
 gulp
 ```
-The default task runs the project using a development environment.
 
-To seed the database with an admin and initial user run
+This runs the application in development mode with build automation enabled.
+
+---
+
+### Seed Database (Admin Setup)
+
+To initialize the database with default admin and user accounts:
+
 ```
 MONGO_SEED=true npm start
 ```
-the CLI output will include there passwords. Be sure to run this only once unless you mean to overwrite the admin's password.
 
-## Contribute
+The CLI will output generated credentials.
 
-PRs accepted.
+Run this only once unless you want to reset the admin password.
 
-## License
+---
 
-GPL-3.0
+## 🛠️ Development
+
+* Frontend tasks handled using **Gulp**
+* Dependencies managed via **NPM + Bower**
+* Modular structure for easy extension of CTF features
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+Steps:
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit changes
+4. Open a Pull Request
+
+Keep code clean and consistent with the project structure.
+
+---
+
+## 📄 License
+
+Licensed under the **GPL-3.0 License**.
+
+You are free to use, modify, and distribute under the same license.
+
+---
+
+## 🏁 Note
+
+* Suitable for CTF competitions, cybersecurity training, and educational labs.
+* For production use, additional security and scaling improvements are recommended.
+
+
